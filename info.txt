@@ -1,0 +1,15 @@
+Name: Zul Cristian Purba
+Student ID (NIM): 2581020
+
+Domain link: cristianpurba.site
+
+Approved Final Project website:
+WWF (World Wide Fund for Nature) — https://www.worldwildlife.org/
+
+Tailwind classes used:
+1. flex — Used in the navigation bar to arrange items in a row.
+2. items-center — Used in the navigation bar to vertically align its items in the center.
+3. justify-between — Used in the navigation bar to place items at opposite ends with space between them.
+4. text-white — Used for text that needs to appear white, such as text over a dark background.
+5. bg-black — Used to apply a black background to elements such as the navigation bar or sections.
+6. md: — Responsive prefix used with Tailwind classes (for example, md:flex) to apply styling at medium screen sizes and larger. Used to adjust layout for wider screens.
